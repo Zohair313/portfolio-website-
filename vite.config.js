@@ -8,5 +8,7 @@ export default defineConfig({
     tailwindcss(),
     react()
   ],
-  base: '/portfolio-website-/',
+  // Relative base works on both Vercel (site root "/") and
+  // GitHub Pages (subpath "/portfolio-website-/").
+  base: './',
 })
